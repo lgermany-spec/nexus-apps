@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2025.1",
-    "last_update": "2026-12-16",
+    "last_update": "2027-01-01",
     "sources": {
       "cotisations": "https://www.urssaf.fr",
       "ir": "https://www.impots.gouv.fr",
@@ -27,7 +27,7 @@
     "annee": 2025,
     "tranches": [
       {
-        "plafond": 11600,
+        "plafond": 11855,
         "taux": 0
       },
       {
